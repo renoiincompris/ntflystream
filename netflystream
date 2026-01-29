@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #141414;
+            color: white;
+        }
+        header {
+            background-color: #000;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e50914;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero {
+            background-image: url('https://via.placeholder.com/1920x1080/000000/FFFFFF?text=Hero+Image'); /* Remplacez par une vraie image */
+            background-size: cover;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: #e50914;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .row {
+            margin: 20px 0;
+            padding: 0 20px;
+        }
+        .row h2 {
+            margin-bottom: 10px;
+        }
+        .carousel {
+            display: flex;
+            overflow-x: auto;
+            gap: 10px;
+        }
+        .movie {
+            min-width: 200px;
+            height: 120px;
+            background-color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .movie img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Netflix Clone</div>
+        <nav>
+            <ul>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Séries</a></li>
+                <li><a href="#">Films</a></li>
+                <li><a href="#">Ma Liste</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Titre du Film Principal</h1>
+            <p>Description du film ou série en vedette.</p>
+            <button class="btn">Regarder Maintenant</button>
+            <button class="btn">Ajouter à Ma Liste</button>
+        </div>
+    </section>
+
+    <div class="row">
+        <h2>Films Populaires</h2>
+        <div class="carousel">
+            <div class="movie"><img src="https://via.placeholder.com/200x120/FF0000/FFFFFF?text=Film1" alt="Film 1"></div>
+            <div class="movie"><img src="https://via.placeholder.com/200x120/00FF00/FFFFFF?text=Film2" alt="Film 2"></div>
+            <div class="movie"><img src="https://via.placeholder.com/200x120/0000FF/FFFFFF?text=Film3" alt="Film 3"></div>
+            <!-- Ajoutez plus de films ici -->
+        </div>
+    </div>
+
+    <div class="row">
+        <h2>Séries Tendances</h2>
+        <div class="carousel">
+            <div class="movie"><img src="https://via.placeholder.com/200x120/FFFF00/000000?text=Série1" alt="Série 1"></div>
+            <div class="movie"><img src="https://via.placeholder.com/200x120/FF00FF/FFFFFF?text=Série2" alt="Série 2"></div>
+            <!-- Ajoutez plus de séries ici -->
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Netflix Clone. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+        // JavaScript simple pour gérer les clics sur les films (placeholder)
+        const movies = document.querySelectorAll('.movie');
+        movies.forEach(movie => {
+            movie.addEventListener('click', () => {
+                alert('Film sélectionné ! (Intégrez ici la logique de lecture)');
+            });
+        });
+    </script>
+</body>
+</html>
